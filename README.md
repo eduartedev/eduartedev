@@ -1,126 +1,99 @@
-<h1 align="center">Hola, soy Eduardo Duarte 👋</h1>
-
-<h3 align="center">
-Desarrollador Web Full Stack | Laravel · PHP · Vue.js · AWS
-</h3>
+<h1 align="center">Hi, I'm Eduardo Duarte 👋</h1>
 
 <p align="center">
-Construyo aplicaciones web, APIs, CMS a medida e integraciones para empresas en México.
+  <strong>Full-Stack Web Developer</strong> with <strong>5+ years</strong> of experience building enterprise web applications with <strong>PHP & Laravel</strong>, relational databases (<strong>MySQL</strong> / <strong>PostgreSQL</strong>), software architecture (<strong>Hexagonal Architecture</strong>, <strong>SOLID</strong>), custom CMS, REST APIs, and cloud deployments on <strong>AWS</strong> & <strong>Azure</strong>.
 </p>
 
 <p align="center">
-  <a href="mailto:eduartedev@outlook.com">📩 Contacto</a> ·
+  On the side, in <strong>open source</strong>, I build <strong>developer tools</strong> in <strong>Rust</strong> & <strong>TypeScript</strong> — local web stacks, desktop apps, and MCP servers for AI-assisted workflows.
+</p>
+
+<p align="center">
+  <a href="mailto:eduartedev@outlook.com">📩 Email</a> ·
   <a href="https://www.linkedin.com/in/eduardoduarte95">LinkedIn</a> ·
   <a href="https://github.com/eduartedev">GitHub</a>
 </p>
 
 <p align="center">
-  <em>San Luis Potosí, México · Remoto o híbrido</em>
+  <em>San Luis Potosí, México</em>
 </p>
 
 ---
 
-## 🧰 Stack y tecnologías
+## Experience
 
-### Backend
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-F9322C?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=for-the-badge&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
-  <img src="https://img.shields.io/badge/Ruby_on_Rails-CC0000?style=for-the-badge&logo=rubyonrails&logoColor=white" alt="Ruby on Rails" />
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" alt="REST API" />
-</p>
-
-### Frontend
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Vue.js-42b883?style=for-the-badge&logo=vue.js&logoColor=white" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Blade-F9322C?style=for-the-badge&logo=laravel&logoColor=white" alt="Blade" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-### Bases de datos
-<p>
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-</p>
-
-Procedimientos almacenados · funciones · triggers · modelado y optimización de consultas · caché y colas con Redis
-
-### Nube e integración continua
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" alt="GitHub Actions" />
-</p>
-
-AWS: S3 · ECS · ECR · RDS · ElastiCache · VPC · Azure Blob Storage
-
-### Herramientas y entorno
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx" />
-  <img src="https://img.shields.io/badge/Composer-885630?style=for-the-badge&logo=composer&logoColor=white" alt="Composer" />
-  <img src="https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white" alt="npm" />
-</p>
-
-### Prácticas y metodología
-<p>
-  <img src="https://img.shields.io/badge/Arquitectura_Hexagonal-2C3E50?style=for-the-badge" alt="Arquitectura Hexagonal" />
-  <img src="https://img.shields.io/badge/SOLID-2C3E50?style=for-the-badge" alt="SOLID" />
-  <img src="https://img.shields.io/badge/Código_Limpio-2C3E50?style=for-the-badge" alt="Código Limpio" />
-  <img src="https://img.shields.io/badge/Scrum-009FDA?style=for-the-badge&logo=scrumalliance&logoColor=white" alt="Scrum" />
-  <img src="https://img.shields.io/badge/Desarrollo_Ágil-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Desarrollo Ágil" />
-</p>
-
-| Área | Tecnologías |
-|---|---|
-| **Servidor** | PHP, Laravel, CodeIgniter, Ruby on Rails |
-| **Interfaz** | JavaScript, Vue.js, Blade, Bootstrap, Tailwind CSS |
-| **Bases de datos** | MySQL, PostgreSQL, Redis, procedimientos almacenados, funciones, disparadores |
-| **Nube y CI/CD** | AWS (S3, ECS, ECR, RDS, ElastiCache, VPC), Azure Blob Storage, Docker, GitHub Actions |
-| **Herramientas** | Git, Linux, Nginx, Composer, npm |
-| **Metodología** | Scrum, desarrollo ágil, arquitectura hexagonal, SOLID, código limpio |
+- **Perfiletto Innovation** — Full-Stack Web Developer (May 2025 – Present): Laravel/PHP internal platform & quoting system, AWS (S3, ECS, ECR, RDS), GitHub Actions CI/CD, Git workflow leadership & SOLID refactoring.
+- **Neotek Technologies** — Full-Stack Web Developer (Laravel) (Apr 2022 – Jan 2026): Educational platform & academic/admin APIs, Hexagonal Architecture CMS, Azure Blob Storage, reusable Blade components, production incident triage.
+- **Sistemas Blackcore de México** — PHP Developer (May 2023 – Jan 2025): Enterprise PHP features, legacy refactoring & performance optimization, SOLID/clean code.
+- **Danthop** — Full-Stack Web Developer (Nov 2020 – May 2023): PHP/Laravel backend, MySQL/PostgreSQL (stored procedures, functions, triggers), custom CMS, Blade UIs & REST APIs for mobile apps.
+- **Posco MPPC** — IT Intern (Feb 2020 – Nov 2020): Staff exit notices & permits web system, IT support.
 
 ---
 
-## 🚀 Servicios que puedo ayudarte a desarrollar
+## Tech stack
 
-| Servicio | Qué incluye |
-|---|---|
-| 🧩 Desarrollo web | Aplicaciones, módulos internos, paneles administrativos y CMS a medida |
-| 🔌 APIs e integraciones | Diseño e implementación de APIs, conexión con servicios externos y terceros |
-| 🛠️ Mantenimiento | Refactorización, corrección de bugs, optimización y soporte a sistemas existentes |
-| ☁️ Nube y despliegue | Configuración en la nube, contenedores, bases de datos gestionadas y flujos CI/CD |
-| 🗄️ Bases de datos | Modelado, consultas, procedimientos almacenados, funciones y triggers |
+**Day-to-day & cloud**
 
-Disponible para proyectos por encargo: desarrollo desde cero, nuevas funcionalidades, integración de APIs y soporte a sistemas en producción.
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Laravel-F9322C?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
+  <img src="https://img.shields.io/badge/CodeIgniter-EF4223?style=flat-square&logo=codeigniter&logoColor=white" alt="CodeIgniter" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Vue.js-42b883?style=flat-square&logo=vue.js&logoColor=white" alt="Vue.js" />
+  <img src="https://img.shields.io/badge/Blade-F9322C?style=flat-square&logo=laravel&logoColor=white" alt="Blade" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/MySQL-005C84?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+</p>
+
+**Open-source tooling**
+
+<p>
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte" />
+  <img src="https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black" alt="Tauri" />
+</p>
 
 ---
 
-## 💼 Experiencia
+## Open source & developer tooling
 
-Desarrollador freelance con **más de 5 años de experiencia** en diseño, construcción y mantenimiento de aplicaciones web para empresas en sectores como educación, manufactura, comercio y tecnología.
+### Featured projects
 
-| Empresa | Rol | Periodo |
-|---|---|---|
-| **Perfiletto Innovation** | Desarrollador web full stack | May 2025 – Presente |
-| **Neotek Technologies** | Desarrollador web full stack (Laravel) | Abr 2022 – Ene 2026 |
-| **Sistemas Blackcore de México** | Desarrollador PHP | May 2023 – Ene 2025 |
-| **Danthop** | Desarrollador web full stack | Nov 2020 – May 2023 |
+| Project | Description |
+|--------|-------------|
+| [**devkit**](https://github.com/eduartedev/devkit) | Portable **Windows** local web stack: Nginx, PHP (FastCGI), MariaDB on **127.0.0.1**, with a Rust CLI and optional Tauri desktop panel. |
+| [**mysql-mcp-serve**](https://github.com/eduartedev/mysql-mcp-serve) | **MCP server** for **MySQL/MariaDB** or **PostgreSQL**: schema discovery, paginated queries, PII masking, and guarded writes (read-only by default). |
+| [**StashMango**](https://github.com/eduartedev/StashMango) | Desktop **Git client** (Tauri + Svelte): commit graph at the center; UI adapts to what you select. Uses system `git`. |
+| [**open-chatui**](https://github.com/eduartedev/open-chatui) | Lightweight **chat UI** on **Laravel for Rust**, Inertia, Svelte 5, and Tailwind — users, providers, chats, and messages (SQLite by default). |
 
-**Enfoque habitual:** Laravel/PHP, APIs REST, CMS a medida, arquitectura hexagonal, SOLID, despliegue en AWS y Azure.
+### More open source
 
-**Formación:** Ingeniería en Sistemas Computacionales — ITSLP (2019) · Español (nativo) · Inglés (A2)
+| Project | Description |
+|--------|-------------|
+| [**jobsearch**](https://github.com/eduartedev/jobsearch) · **WIP / paused** | Local job-search UI (Laravel + Vue/Inertia) with a hybrid AI provider: **Ollama** or **Claude**. Early work in progress. |
+| [**mcp-weather**](https://github.com/eduartedev/mcp-weather) | Small **MCP server** that geocodes a location and returns a **Open-Meteo** weather forecast for agents. |
+| [**profile-laravel-rust**](https://github.com/eduartedev/profile-laravel-rust) | Profile page experiment using **Laravel for Rust** and **Svelte** (minimal scaffold). |
 
 ---
 
-## 📬 Contacto
+## GitHub stats
 
-¿Tienes un proyecto o necesitas apoyo en un sistema existente?
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=eduartedev&show_icons=true&theme=default&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduartedev&layout=compact&hide_border=true" alt="Top languages" height="165" />
+</p>
 
-Escríbeme a **[eduartedev@outlook.com](mailto:eduartedev@outlook.com)** o conéctate en [LinkedIn](https://www.linkedin.com/in/eduardoduarte95).
+---
+
+## Education & contact
+
+**B.S. in Computer Systems Engineering** — Instituto Tecnológico de San Luis Potosí (ITSLP)
+
+Questions or collaboration? **[eduartedev@outlook.com](mailto:eduartedev@outlook.com)** · [LinkedIn](https://www.linkedin.com/in/eduardoduarte95) · San Luis Potosí, México
